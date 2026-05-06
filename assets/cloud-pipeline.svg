@@ -1,0 +1,49 @@
+<svg width="920" height="600" viewBox="0 0 920 600" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Cloud release pipeline visual</title>
+  <desc id="desc">A stylized DevOps release pipeline connecting source control, build, security, cloud infrastructure, mobile releases, and monitoring.</desc>
+  <rect width="920" height="600" rx="34" fill="#10161D"/>
+  <path d="M110 451C167 377 210 352 281 376C336 394 353 331 413 297C493 252 555 306 596 253C647 189 731 177 811 220" stroke="#2A3949" stroke-width="2"/>
+  <path d="M91 163C157 120 219 112 277 140C335 168 374 149 421 116C496 64 575 81 642 132C700 176 760 171 824 137" stroke="#243140" stroke-width="2"/>
+  <g filter="url(#shadow)">
+    <rect x="92" y="255" width="158" height="116" rx="22" fill="#F6F8FB"/>
+    <rect x="293" y="255" width="158" height="116" rx="22" fill="#F6F8FB"/>
+    <rect x="494" y="255" width="158" height="116" rx="22" fill="#F6F8FB"/>
+    <rect x="695" y="255" width="133" height="116" rx="22" fill="#F6F8FB"/>
+  </g>
+  <path d="M250 313H293" stroke="#E1A23A" stroke-width="4" stroke-linecap="round"/>
+  <path d="M451 313H494" stroke="#E1A23A" stroke-width="4" stroke-linecap="round"/>
+  <path d="M652 313H695" stroke="#E1A23A" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="171" cy="313" r="24" fill="#1D6F8F"/>
+  <path d="M160 314L168 322L183 304" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="372" cy="313" r="24" fill="#375A7F"/>
+  <path d="M360 306H384M360 313H384M360 320H377" stroke="white" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="573" cy="313" r="24" fill="#198A69"/>
+  <path d="M562 320C562 310 568 304 573 304C578 304 584 310 584 320" stroke="white" stroke-width="4" stroke-linecap="round"/>
+  <path d="M557 320H589" stroke="white" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="762" cy="313" r="24" fill="#A64E2E"/>
+  <path d="M752 305H772V321H752V305Z" stroke="white" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M758 299H766" stroke="white" stroke-width="4" stroke-linecap="round"/>
+  <text x="171" y="345" text-anchor="middle" fill="#0E1720" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700">Source</text>
+  <text x="372" y="345" text-anchor="middle" fill="#0E1720" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700">Build</text>
+  <text x="573" y="345" text-anchor="middle" fill="#0E1720" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700">Cloud</text>
+  <text x="762" y="345" text-anchor="middle" fill="#0E1720" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="700">Observe</text>
+  <g opacity=".95">
+    <rect x="126" y="108" width="185" height="86" rx="18" fill="#17212B" stroke="#2F4154"/>
+    <rect x="610" y="407" width="194" height="86" rx="18" fill="#17212B" stroke="#2F4154"/>
+    <rect x="361" y="110" width="198" height="86" rx="18" fill="#17212B" stroke="#2F4154"/>
+  </g>
+  <text x="151" y="143" fill="#E9F0F7" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700">Security gates</text>
+  <text x="151" y="169" fill="#9EB0C2" font-family="Inter, Arial, sans-serif" font-size="14">SonarCloud, Defender, GHAS</text>
+  <text x="386" y="143" fill="#E9F0F7" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700">Infrastructure as code</text>
+  <text x="386" y="169" fill="#9EB0C2" font-family="Inter, Arial, sans-serif" font-size="14">Terraform and Azure Bicep</text>
+  <text x="635" y="442" fill="#E9F0F7" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700">Mobile releases</text>
+  <text x="635" y="468" fill="#9EB0C2" font-family="Inter, Arial, sans-serif" font-size="14">Fastlane to App Store and Play</text>
+  <circle cx="118" cy="108" r="7" fill="#E1A23A"/>
+  <circle cx="350" cy="110" r="7" fill="#E1A23A"/>
+  <circle cx="609" cy="407" r="7" fill="#E1A23A"/>
+  <defs>
+    <filter id="shadow" x="70" y="237" width="780" height="160" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000000" flood-opacity=".24"/>
+    </filter>
+  </defs>
+</svg>
